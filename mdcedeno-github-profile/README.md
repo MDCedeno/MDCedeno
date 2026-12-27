@@ -8,7 +8,7 @@ I'm an Information Technology graduate currently working in B2B development and 
 
 I'm also interested in software engineering, backend development, system architecture, and building practical applications that solve real-world problems.
 
-📍 Philippines | 💻 Aspiring Software Engineer
+📍 Philippines · 💻 Aspiring Software Engineer
 
 ---
 
@@ -68,6 +68,7 @@ An independent technical demonstration inspired by common B2B integration concep
 
 - **Planned implementation:** XML feed structure and transformation, data validation, SQL-based checks, simulated inbound/outbound processing, and integration testing.
 - **Technology focus:** XML, XSLT, XPath, XQuery, SQL, and data validation.
+- **Status:** Planned — not yet published.
 
 ---
 
