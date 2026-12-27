@@ -68,7 +68,6 @@ An independent technical demonstration inspired by common B2B integration concep
 
 - **Planned implementation:** XML feed structure and transformation, data validation, SQL-based checks, simulated inbound/outbound processing, and integration testing.
 - **Technology focus:** XML, XSLT, XPath, XQuery, SQL, and data validation.
-- **Status:** Planned — not yet published.
 
 ---
 
