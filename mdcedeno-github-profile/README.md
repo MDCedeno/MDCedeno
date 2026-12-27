@@ -8,7 +8,7 @@ I'm an Information Technology graduate currently working in B2B development and 
 
 I'm also interested in software engineering, backend development, system architecture, and building practical applications that solve real-world problems.
 
-📍 Philippines · 💻 Aspiring Software Engineer
+📍 Philippines | 💻 Aspiring Software Engineer
 
 ---
 
